@@ -1,0 +1,26 @@
+# Virtual Environments
+venv/
+env/
+.env
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Databases
+*.db
+*.sqlite3
+*.sqlite
+boutique_ar.db
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor configurations
+.vscode/
+.idea/
+
+# Temporary / Helper scripts
+reset_db.py
